@@ -487,3 +487,84 @@ a {
         height: 150px;
     }
 }
+
+/* Improve paragraph spacing on story pages */
+
+.story-body p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.story-article p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* Improve story page layout */
+
+.story-main {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 25px;
+    box-sizing: border-box;
+}
+
+.story-body {
+    padding: 10px 5px;
+}
+
+.story-body p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* Mobile phone spacing */
+@media (max-width: 600px) {
+    .story-main {
+        padding: 0 20px;
+        margin: 25px auto;
+    }
+
+    .story-body {
+        padding: 5px 0;
+    }
+}
+
+/* Centre Contact section and Footer */
+
+#contact {
+    text-align: center;
+}
+
+#contact .section-heading {
+    text-align: center;
+}
+
+#contact p {
+    text-align: center;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-content p {
+    text-align: center;
+    margin: 12px auto;
+}
+
+/* Keep everything centred on mobile */
+@media (max-width: 600px) {
+    #contact,
+    .site-footer,
+    .footer-content {
+        text-align: center;
+    }
+}
